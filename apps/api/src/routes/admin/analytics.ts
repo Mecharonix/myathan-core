@@ -64,7 +64,7 @@ export async function analyticsRoutes(app: FastifyInstance) {
   // Queue a remote command for a device
   const commandSchema = z.object({
     command: z.enum(['ota_update', 'wifi_reset', 'restart']),
-    payload: z.record(z.unknown()).optional(),
+    payload: z.record(z.string(), z.unknown()).optional(),
   });
 
   app.post<{ Params: { deviceId: string } }>(
