@@ -17,9 +17,21 @@
   "engines": {
     "node": ">=20.0.0"
   },
+  "dependencies": {
+    "fastify": "^5.12.10"
+  },
   "overrides": {
     "@esbuild-kit/core-utils": {
       "esbuild": "0.25.12"
-    }
+    },
+    "fast-jwt": "6.3.8",
+    "fast-uri@3": "3.1.9",
+    "find-my-way": "9.11.0",
+    "@fastify/busboy": "3.2.7",
+    "fast-xml-parser": "5.12.2",
+    "fast-xml-builder": "1.3.4",
+    "semver@6": "6.3.2",
+    "semver@7": "7.8.6",
+    "vite": "7.3.8"
   }
 }

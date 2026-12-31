@@ -26,7 +26,7 @@ const heartbeatSchema = z.object({
   lon: z.number().min(-180).max(180).optional(),
   wifiRssi: z.number().int().min(-100).max(0).optional(),
   uptime: z.number().int().nonnegative().optional(),
-  prayerPlays: z.record(z.number().int().nonnegative()).optional(),
+  prayerPlays: z.record(z.string(), z.number().int().nonnegative()).optional(),
   errors: z.number().int().nonnegative().optional(),
   consumedTriggerId: z.string().uuid().optional(),
 });
